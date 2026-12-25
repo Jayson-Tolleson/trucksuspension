@@ -1,0 +1,41 @@
+{
+  "parts": [
+    {
+      "part_id": "PRM-001",
+      "part_name": "Auxiliary_Output_Gear_24T",
+      "sub_assembly": "12_Injected_Parametric",
+      "material_key": "STEEL_8620_CARB",
+      "builder": "gear",
+      "params": {
+        "module_mm": 3.0,
+        "teeth": 24,
+        "width_mm": 22.0,
+        "bore_dia_mm": 35.0,
+        "helix_angle_deg": 20.0
+      },
+      "location": {
+        "translation_mm": [120.0, 0.0, 0.0],
+        "rotation_deg": [0.0, 0.0, 0.0]
+      },
+      "export_individual_step": true,
+      "notes": "Remade with core.primitives.make_gear"
+    },
+    {
+      "part_id": "PRM-002",
+      "part_name": "Custom_Bearing_Sleeve_90OD",
+      "sub_assembly": "12_Injected_Parametric",
+      "material_key": "STEEL_4140_PH",
+      "builder": "bearing_sleeve",
+      "params": {
+        "bearing_od_mm": 90.0,
+        "sleeve_wall_mm": 4.76,
+        "width_mm": 20.0
+      },
+      "location": {
+        "translation_mm": [140.0, 0.0, 0.0],
+        "rotation_deg": [0.0, 0.0, 0.0]
+      },
+      "export_individual_step": true
+    }
+  ]
+}

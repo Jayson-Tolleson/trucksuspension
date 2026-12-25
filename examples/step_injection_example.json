@@ -1,0 +1,17 @@
+{
+  "parts": [
+    {
+      "part_id": "EXT-001",
+      "part_name": "Custom_Suspension_Bracket",
+      "sub_assembly": "11_Injected_STEP",
+      "material_key": "AL_6061_T651",
+      "step_file": "../straightening6susp.step",
+      "export_individual_step": false,
+      "location": {
+        "translation_mm": [-1412.0, 1655.0, 0.0],
+        "rotation_deg": [0.0, 0.0, 0.0]
+      },
+      "notes": "Shift from straightening6susp.step global coords toward HM290 (0,0,0) datum."
+    }
+  ]
+}
