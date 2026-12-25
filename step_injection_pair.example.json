@@ -1,0 +1,46 @@
+{
+  "parts": [
+    {
+      "step_file": "input_parts/part_1.step",
+      "part_id": "EXT-001",
+      "part_name": "Injected_Part_1",
+      "sub_assembly": "11_Injected_STEP",
+      "material_key": "AL_6061_T651",
+      "optimize_step": true,
+      "optimizer_options": {
+        "unify_faces": true,
+        "unify_edges": true,
+        "concat_bspline_edges": true,
+        "shape_fix_before": true,
+        "shape_fix_after": true,
+        "validate": true
+      },
+      "location": {
+        "translation_mm": [0.0, 0.0, 0.0],
+        "rotation_deg": [0.0, 0.0, 0.0]
+      },
+      "notes": "First injected STEP component. Replace filename and pose as required."
+    },
+    {
+      "step_file": "input_parts/part_2.step",
+      "part_id": "EXT-002",
+      "part_name": "Injected_Part_2",
+      "sub_assembly": "11_Injected_STEP",
+      "material_key": "STEEL_4140_PH",
+      "optimize_step": true,
+      "optimizer_options": {
+        "unify_faces": true,
+        "unify_edges": true,
+        "concat_bspline_edges": true,
+        "shape_fix_before": true,
+        "shape_fix_after": true,
+        "validate": true
+      },
+      "location": {
+        "translation_mm": [0.0, 0.0, 0.0],
+        "rotation_deg": [0.0, 0.0, 0.0]
+      },
+      "notes": "Second injected STEP component. Replace filename and pose as required."
+    }
+  ]
+}
